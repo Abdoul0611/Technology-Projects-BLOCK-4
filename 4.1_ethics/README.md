@@ -3,10 +3,10 @@
 Welcome! This repository contains your group’s template for analysing one real-world case and producing a concise, well‑evidenced recommendation.
 
 ## 🎯 Your task (summary)
-- Read the assigned case in `cases/CASE-X.md`.
-- Work in your group of three, rotating roles halfway through (Research Lead, Discussion Lead, Scribe & Synthesiser).
+- Read one of the cases in `cases/CASE-X.md`.
+- Work in your group of 3, rotating roles halfway through (Research Lead, Discussion Lead, Scribe & Synthesiser).
 - Complete **all sections** in `REPORT.md`.
-- Prepare a **2‑minute presentation** using `docs/presentation-template.md` (optional if your lecturer requires it).
+- Prepare a **2‑minute presentation** and upload it to your GitHub repo.
 
 ## ⏱️ Suggested flow
 1. **Case assignment** → open your case file in `cases/`.
