@@ -10,7 +10,7 @@
   - Scribe & Synthesiser: `Name` → `Name`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
+- **AI Hiring System & Indirect Discrimination Case 1** `CASE-X`
 - **One-sentence summary:**  
 - **Key context & facts (bullet points):**
   - 
