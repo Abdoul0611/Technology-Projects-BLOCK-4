@@ -74,7 +74,10 @@ Each bullet should name the issue and the action, with brief justification.
 
 
 ## 8) Team Reflection (≤120 words)
-- What worked in collaboration and where you’d improve.
+- Team reflection
+- Our team could of worked better if my colleague did part of his job. I had to look at the legal side and at the ethical issues, then add my findings. I had to discuss the stakeholders bymyself to see harms and benefts I missed.
+
+- Next time the work would improve if I start teh research earleier and set clearer deadlines fro each paart. We could also check each other's sources, so the the report and presentaation are consistent.
 
 ---
 
