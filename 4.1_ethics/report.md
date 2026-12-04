@@ -69,8 +69,7 @@ Each bullet should name the issue and the action, with brief justification.
 - Rebuild the model. Use more balanced data.
 - Give the to applicants to appeal. Let them know how the tool is used and give the option to request for a human review.
 - Monitor the tool nonstop. Give someone the job to monitor the tool continiously.
-- Hold the vendor accountable. 
-
+- Hold the vendor accountable.
 
 
 ## 8) Team Reflection (≤120 words)
