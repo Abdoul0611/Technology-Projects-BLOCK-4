@@ -4,8 +4,8 @@
 > **Instructions**: Work in **pairs**. Use this template to write your 2–3 page Markdown report. Replace all prompts with your content and delete helper text.
 
 First, choose:
-- **One data‑centre operator** (e.g., AWS, Azure/Microsoft, Google, Equinix, Digital Realty, OVH) and
-- **One digital platform** (e.g., YouTube, Instagram, Netflix, TikTok, X, or a generative‑AI service).
+- My **data‑centre operator** is going to be Google
+- My **digital platform** is going to be Youtube
 
 > Keep claims grounded in the companies’ published reports or reputable analyses. **Link and cite every number.**
 
